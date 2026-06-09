@@ -1,0 +1,242 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Background */
+body{
+    min-height:100vh;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    padding:40px 20px;
+    color:#fff;
+}
+
+/* Form Card */
+div form{
+    background: rgba(255,255,255,0.08);
+    backdrop-filter: blur(20px);
+    padding:40px;
+    width:450px;
+    border-radius:20px;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+    transition:0.4s ease;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+div form:hover{
+    transform:translateY(-8px);
+    box-shadow:0 25px 60px rgba(0,0,0,0.5);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    font-weight:600;
+    letter-spacing:1px;
+}
+
+h2,h3{
+    margin-top:15px;
+    margin-bottom:10px;
+    font-weight:500;
+}
+
+/* Labels */
+label{
+    font-size:14px;
+    font-weight:500;
+}
+
+/* Inputs */
+input[type="text"],
+select{
+    width:100%;
+    padding:12px;
+    margin-top:8px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+    background:rgba(255,255,255,0.15);
+    color:white;
+    font-size:14px;
+    transition:0.3s;
+}
+
+input[type="text"]::placeholder{
+    color:#ddd;
+}
+
+input[type="text"]:focus,
+select:focus{
+    background:rgba(255,255,255,0.25);
+    box-shadow:0 0 10px rgba(255,255,255,0.4);
+}
+
+/* Radio & Checkbox */
+input[type="radio"],
+input[type="checkbox"]{
+    margin-right:6px;
+    accent-color:#00d4ff;
+}
+
+/* Button */
+button{
+    width:100%;
+    padding:12px;
+    margin-top:20px;
+    border:none;
+    border-radius:10px;
+    font-weight:600;
+    font-size:15px;
+    cursor:pointer;
+    transition:0.3s;
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+/* Output Card */
+#output{
+    width:450px;
+    margin-top:25px;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(20px);
+    box-shadow:0 15px 40px rgba(0,0,0,0.4);
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+#output p{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+/* Get All Users Button */
+button[onclick="GetAllUsers()"]{
+    width:200px;
+    margin-top:25px;
+}
+
+/* Table */
+table{
+    width:95%;
+    margin-top:30px;
+    border-collapse:collapse;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 20px 50px rgba(0,0,0,0.4);
+}
+
+thead{
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+}
+
+th{
+    padding:15px;
+    font-weight:600;
+    letter-spacing:0.5px;
+}
+
+td{
+    padding:12px;
+    font-size:14px;
+}
+
+tbody tr{
+    transition:0.3s;
+}
+
+tbody tr:nth-child(even){
+    background:rgba(255,255,255,0.05);
+}
+
+tbody tr:hover{
+    background:rgba(0,212,255,0.2);
+    transform:scale(1.01);
+}
+
+/* Responsive */
+@media(max-width:600px){
+    div form,
+    #output{
+        width:100%;
+    }
+
+    table{
+        font-size:12px;
+    }
+
+    th, td{
+        padding:8px;
+    }
+}
+#userid{
+    width:250px;
+    padding:12px 15px;
+    border:none;
+    outline:none;
+    border-radius:12px;
+    font-size:15px;
+    background:rgba(255,255,255,0.12);
+    color:white;
+    backdrop-filter:blur(10px);
+    border:1px solid rgba(255,255,255,0.15);
+    transition:0.3s ease;
+    box-shadow:0 8px 20px rgba(0,0,0,0.25);
+}
+
+#userid::placeholder{
+    color:#ddd;
+}
+
+#userid:focus{
+    background:rgba(255,255,255,0.2);
+    border:1px solid #00c6ff;
+    box-shadow:0 0 15px rgba(0,198,255,0.6);
+    transform:scale(1.02);
+}
+
+button[onclick="GetUserById()"]{
+    width:250px;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(45deg,#00c6ff,#0072ff);
+    color:white;
+    font-size:15px;
+    font-weight:600;
+    cursor:pointer;
+    transition:0.3s ease;
+    box-shadow:0 10px 25px rgba(0,0,0,0.3);
+}
+
+button[onclick="GetUserById()"]:hover{
+    transform:translateY(-3px) scale(1.03);
+    box-shadow:0 15px 30px rgba(0,0,0,0.45);
+}
+
+button[onclick="GetUserById()"]:active{
+    transform:scale(0.98);
+}
+#userid{
+    margin-bottom:25px;
+}
+
+button[onclick="GetUserById()"]{
+    margin-top:10px;
+}

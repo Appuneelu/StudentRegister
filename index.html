@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="./script.js"></script>
+    <div>
+        <form>
+            <h1>Student Registration Form</h1>
+            <label for="fname">Enter First Name : </label>
+            <input type="text" name="FirstName" id="fname" placeholder="Enter First Name">
+            <br><br>
+             <label for="lname">Enter Last Name : </label>
+            <input type="text" name="LastName" id="lname" placeholder="Enter Last Name">
+            <br><br>
+            <label>Gender : </label>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">Male</label>
+            <input type="radio" name="gender" id="female" value="female">
+            <label for="female">Female</label>
+            <br><br>
+            <h3>Select Course:</h3>
+            <select name="courses" id="course">
+               <option value="">select Course</option>
+               <option value="java">Java</option>
+               <option value="python">Python</option>
+               <option value="js">JavaScript</option>
+               <option value="react">React</option>
+            </select>
+            <br><br>
+            <h2>Select Locations : </h2>
+             <input type="checkbox" name="Locations" id="location1" value="Hyderabad">
+            <label for="location1">Hyderabad</label>
+            <input type="checkbox" name="Locations" id="location2" value="Bengaluru">
+             <label for="location2">Bengaluru</label>
+              <input type="checkbox" name="Locations" id="location3" value="Pune">
+             <label for="location3">Pune</label>
+            <input type="checkbox" name="Locations" id="location4" value="Mumbai">
+             <label for="location4">Mumbai</label>
+             <br><br>
+            <button onclick="Register(event)">Register</button>
+        </form>
+    </div>
+    <h2>Last Registered Details : </h2>
+    <div id="output"></div>
+
+    <button onclick="GetAllUsers()">GetAllUsers</button>
+    <br><br>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>id</th>
+                <th>fname</th>
+                <th>lname</th>
+                <th>gender</th>
+                <th>course</th>
+                <th>locations</th>
+            </tr>
+        </thead>
+        <tbody id="tablebody"></tbody>
+    </table>
+
+    <input type="number" name="num" id="userid" placeholder="Enter User Id">
+    <br><br>
+    <button onclick="GetUserById()">GetUserById</button>
+
+</body>
+</html>
